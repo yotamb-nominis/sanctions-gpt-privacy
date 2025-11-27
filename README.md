@@ -18,6 +18,6 @@ This GPT uses a custom API to check whether a crypto wallet address appears on a
 - We do not retain or share any data beyond the purpose of the sanction check.
 
 ## Contact
-For questions or concerns, contact [your email here].
+For questions or concerns, contact support@nominis.io
 
 _Last updated: November 24, 2025_
